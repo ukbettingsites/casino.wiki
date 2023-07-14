@@ -1,0 +1,1 @@
+Information goes here relating to the specific rules from ASA that apply to the UK casino and sports betting industries.
