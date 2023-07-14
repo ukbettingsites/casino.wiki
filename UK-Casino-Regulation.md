@@ -1,0 +1,1 @@
+Information goes here for current UK regulation and information concerning the UK Regulator - UKGC
