@@ -8,7 +8,7 @@ The top performing Casino brands as reviewed by the the UK Casino Team, based ou
 1. [Coral Casino](https://www.bestbettingsites.com/to/coral-uk-casino)
 1. [MrMega Casino](https://www.bestbettingsites.com/to/mrmega-uk-casino)
 
-The operators above were consistently the best performers in our 2023 casino tests and had the highest aggregate scores across all categories.
+The operators above were consistently the best performers in our 2024 casino tests and had the highest aggregate scores across all categories.
 
 While aggregate scores may represent the needs of many users, we understand that specific criteria can have a greater significance for some users; the availability of certain bonuses, accessibility settings, options for specific deposit and withdrawal methods...
 
